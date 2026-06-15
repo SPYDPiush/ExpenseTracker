@@ -10,7 +10,7 @@ function CreateUser() {
   const Email = useRef(null);
   const Password = useRef(null);
 
-  const { regForm, dispatch } = useAuth();
+  const { dispatch } = useAuth();
 
   const handleSubmit = (e) => {
     e.preventDefault();

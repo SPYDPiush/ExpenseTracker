@@ -1,4 +1,5 @@
 import CreateUser from "./component/CreateUser"
+import Login from "./component/Login"
 
 
 function App() {
@@ -6,7 +7,8 @@ function App() {
 
   return (
     <>
-    <CreateUser />
+    {/* <CreateUser /> */}
+    <Login />
     </>
   )
 }
