@@ -1,3 +1,4 @@
+import CreateUser from "./component/CreateUser"
 
 
 function App() {
@@ -5,7 +6,7 @@ function App() {
 
   return (
     <>
-    Hello
+    <CreateUser />
     </>
   )
 }
